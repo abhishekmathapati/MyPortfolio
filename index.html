@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Title & Metadata -->
+  <title>Abhishek M. | Aspiring AI &amp; Data Science Engineer</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Abhishek M., a 2nd-year Artificial Intelligence and Data Science engineering student at Srinivas Institute of Technology, Mangalore (VTU)."
+  />
+  <meta
+    name="keywords"
+    content="Abhishek M., AI and Data Science, Engineering Student, Machine Learning, Python, Portfolio, Mangalore, VTU, Srinivas Institute of Technology"
+  />
+  <meta name="author" content="Abhishek M." />
+  <meta name="theme-color" content="#0B1120" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Abhishek M. | Aspiring AI &amp; Data Science Engineer" />
+  <meta
+    property="og:description"
+    content="Portfolio showcasing academic projects, technical skills, education, languages, and certifications of Abhishek M."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Syne (headings), DM Sans (body), Fira Code (labels/tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fira+Code:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Lucide Icons CDN -->
+  <script defer src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Apply saved theme before paint to prevent flash -->
+  <script>
+    try {
+      if (localStorage.getItem("portfolio-theme") === "light") {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    } catch {}
+  </script>
+
+  <!-- Main JavaScript -->
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <!-- Dynamic glowing scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Interactive Hanging Pull-Cord Switch (Pull or click to toggle Light / Dark Mode) -->
+  <div class="pull-cord-wrap" id="pullCordWrap">
+    <div class="cord-mount" aria-hidden="true"></div>
+    <button
+      type="button"
+      class="pull-cord"
+      id="themeToggle"
+      role="switch"
+      aria-checked="false"
+      aria-label="Pull cord to turn on light mode"
+      title="Pull or click for Light / Dark Mode"
+    >
+      <span class="cord-string" id="cordString" aria-hidden="true"></span>
+      <span class="cord-knot" aria-hidden="true"></span>
+      <span class="cord-handle" id="cordHandle" aria-hidden="true">
+        <i data-lucide="lightbulb" class="icon-sun"></i>
+        <i data-lucide="moon" class="icon-moon"></i>
+      </span>
+      <span class="cord-label" id="cordLabel" aria-hidden="true">Pull for Light</span>
+    </button>
+  </div>
+
+  <!-- Subtle Background Grid, 3D Horizon Grid, Floating 3D Cubes & Dynamic Glows -->
+  <div class="bg-effects" id="bgEffects" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-grid-3d"></div>
+    <div class="glow glow-top"></div>
+    <div class="glow glow-side"></div>
+    <div class="glow glow-bottom"></div>
+
+    <!-- Subtle rotating 3D wireframe cubes in background depth -->
+    <div class="cube-3d cube-a">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="cube-3d cube-b">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="cube-3d cube-c">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Abhishek M. Home">
+        <span class="brand-badge">AM</span>
+        <span class="brand-name">Abhishek M<span class="accent-dot">.</span></span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#languages" class="nav-link">Languages</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <!-- Mobile Menu Button -->
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <i data-lucide="menu" class="icon-menu"></i>
+          <i data-lucide="x" class="icon-close"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO / HOME SECTION
+         Cutout photo is at assets/profile-cutout.png
+         Hidden by default; tap/click the card to reveal or hide it.
+         ========================================================= -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>2nd Year AI &amp; DS Student &middot; Seeking Internships</span>
+          </div>
+
+          <p class="hero-greeting">Hi, I'm <span class="text-bright">Abhishek M.</span></p>
+          <h1 class="hero-title">
+            Aspiring <span class="gradient-text">AI &amp; Data Science</span> Engineer.
+          </h1>
+          <p class="hero-description">
+            Second-year Artificial Intelligence and Data Science engineering student with an
+            interest in machine learning and software development. Familiar with Python, C, Java,
+            HTML, and Git—seeking an internship to strengthen practical skills and contribute to
+            innovative technology projects.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i data-lucide="mail"></i>
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <i data-lucide="map-pin"></i>
+              <span>Mangalore, Karnataka, India</span>
+            </div>
+            <div class="meta-item">
+              <i data-lucide="graduation-cap"></i>
+              <span>VTU &middot; Class of 2029</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Cutout with 3D Orbital Stage (Hidden until tapped/clicked) -->
+        <div class="hero-visual reveal">
+          <div class="profile-stage">
+            <div class="orbit-ring orbit-1" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-2" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-3" aria-hidden="true"></div>
+
+            <div class="profile-frame" id="profileTilt">
+              <button
+                type="button"
+                class="profile-image-wrap profile-reveal-btn"
+                id="profileRevealBtn"
+                aria-pressed="false"
+                aria-label="Tap to reveal Abhishek M.'s profile photo"
+              >
+                <img
+                  src="assets/profile-cutout.png"
+                  alt="Portrait photo of Abhishek M."
+                  class="profile-image profile-cutout"
+                  width="1013"
+                  height="1280"
+                />
+
+                <span class="profile-cover" aria-hidden="true">
+                  <span class="cover-monogram">AM</span>
+                  <span class="cover-pill">
+                    <i data-lucide="eye"></i>
+                    <span>Tap to reveal photo</span>
+                  </span>
+                </span>
+
+                <span class="profile-hide-hint" aria-hidden="true">
+                  <i data-lucide="eye-off"></i>
+                  <span>Tap to hide</span>
+                </span>
+              </button>
+
+              <!-- Floating info badges (sit forward in 3D space) -->
+              <div class="floating-badge badge-top">
+                <i data-lucide="brain-circuit"></i>
+                <div>
+                  <span class="badge-label">Focus</span>
+                  <span class="badge-value">AI &amp; ML</span>
+                </div>
+              </div>
+
+              <div class="floating-badge badge-bottom">
+                <i data-lucide="code-2"></i>
+                <div>
+                  <span class="badge-label">Student</span>
+                  <span class="badge-value">2nd Year B.E.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scroll indicator -->
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <i data-lucide="chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION
+         ========================================================= -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / About Me</span>
+          <h2 class="section-title">Learning, building, and growing in AI &amp; Software.</h2>
+          <p class="section-subtitle">
+            A quick introduction to who I am, what I study, and the areas of technology that excite me.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am an <strong>Artificial Intelligence and Data Science</strong> engineering student
+              at <strong>Srinivas Institute of Technology, Mangalore</strong>, affiliated with
+              <strong>Visvesvaraya Technological University (VTU)</strong>.
+            </p>
+            <p>
+              I am interested in Artificial Intelligence, Machine Learning, Data Science, and
+              Software Development. As a beginner programmer, I focus on strengthening my
+              fundamentals step by step—practicing coding, exploring core concepts, and applying
+              what I learn through academic projects and hands-on training.
+            </p>
+            <p>
+              <strong>Career Objective:</strong> Seeking an internship to strengthen practical
+              skills, gain industry experience, and contribute to innovative technology projects.
+            </p>
+
+            <div class="interests-block">
+              <h3 class="mini-heading">Career Interests</h3>
+              <div class="chip-list">
+                <span class="chip"><i data-lucide="sparkles"></i> Artificial Intelligence</span>
+                <span class="chip"><i data-lucide="cpu"></i> Machine Learning</span>
+                <span class="chip"><i data-lucide="bar-chart-3"></i> Data Science</span>
+                <span class="chip"><i data-lucide="terminal"></i> Software Development</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Info Card -->
+          <aside class="card info-card reveal" aria-label="Personal Snapshot">
+            <div class="info-card-header">
+              <i data-lucide="user-round"></i>
+              <h3>Profile Snapshot</h3>
+            </div>
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Name</span>
+                <span class="info-value">Abhishek M.</span>
+              </li>
+              <li>
+                <span class="info-label">Degree</span>
+                <span class="info-value">B.E. in AI &amp; Data Science</span>
+              </li>
+              <li>
+                <span class="info-label">College</span>
+                <span class="info-value">Srinivas Institute of Technology</span>
+              </li>
+              <li>
+                <span class="info-label">University</span>
+                <span class="info-value">VTU</span>
+              </li>
+              <li>
+                <span class="info-label">Current Year</span>
+                <span class="info-value">2nd Year</span>
+              </li>
+              <li>
+                <span class="info-label">Expected Graduation</span>
+                <span class="info-value">2029</span>
+              </li>
+              <li>
+                <span class="info-label">Location</span>
+                <span class="info-value">Mangalore, Karnataka, India</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LANGUAGES & COMMUNICATION SECTION
+         ========================================================= -->
+    <section id="languages" class="section languages-section" aria-labelledby="languagesHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Communication</span>
+          <h2 class="section-title" id="languagesHeading">Languages &amp; Communication</h2>
+          <p class="section-subtitle">
+            Languages I use for everyday conversation, academic collaboration, and technical work.
+          </p>
+        </div>
+
+        <div class="skills-grid languages-grid">
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box" aria-hidden="true">
+                <i data-lucide="languages"></i>
+              </div>
+              <span class="level-badge level-native">Native / Fluent</span>
+            </div>
+            <div class="lang-heading">
+              <h3 class="skill-name">Kannada</h3>
+              <span class="lang-script" lang="kn">ಕನ್ನಡ</span>
+            </div>
+            <p class="skill-desc">
+              Primary native language used confidently for clear conversation, teamwork, and
+              everyday communication.
+            </p>
+            <div class="level-indicator" aria-label="Proficiency: Native / Fluent">
+              <span class="dot filled filled-native"></span>
+              <span class="dot filled filled-native"></span>
+              <span class="dot filled filled-native"></span>
+              <span class="level-caption">Native / Fluent</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box" aria-hidden="true">
+                <i data-lucide="message-circle"></i>
+              </div>
+              <span class="level-badge level-basic">Fluent</span>
+            </div>
+            <div class="lang-heading">
+              <h3 class="skill-name">Hindi</h3>
+              <span class="lang-script" lang="hi">हिन्दी</span>
+            </div>
+            <p class="skill-desc">
+              Fluent in spoken and understood Hindi, supporting smooth communication across diverse
+              teams and academic environments.
+            </p>
+            <div class="level-indicator" aria-label="Proficiency: Fluent">
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="level-caption">Fluent</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box" aria-hidden="true">
+                <i data-lucide="globe"></i>
+              </div>
+              <span class="level-badge level-beginner">Working Proficiency</span>
+            </div>
+            <div class="lang-heading">
+              <h3 class="skill-name">English</h3>
+              <span class="lang-script" aria-hidden="true">EN</span>
+            </div>
+            <p class="skill-desc">
+              Used daily for coursework, reading technical documentation, writing code, and
+              professional collaboration.
+            </p>
+            <div class="level-indicator" aria-label="Proficiency: Working Proficiency">
+              <span class="dot filled"></span>
+              <span class="dot filled"></span>
+              <span class="dot"></span>
+              <span class="level-caption">Working proficiency</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TECHNICAL SKILLS SECTION
+         ========================================================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Technical Skills</span>
+          <h2 class="section-title">Core skills &amp; current focus.</h2>
+          <p class="section-subtitle">
+            Technologies and foundations I am actively learning and practicing—presented honestly
+            as I build my engineering toolkit.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box">
+                <i data-lucide="code-2"></i>
+              </div>
+              <span class="level-badge level-beginner">Beginner</span>
+            </div>
+            <h3 class="skill-name">Python</h3>
+            <p class="skill-desc">
+              Using Python for programming fundamentals, academic coursework, and introductory
+              machine learning experiments in Google Colab.
+            </p>
+            <div class="level-indicator" aria-label="Skill level: Beginner">
+              <span class="dot filled"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="level-caption">Foundational stage</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box">
+                <i data-lucide="terminal"></i>
+              </div>
+              <span class="level-badge level-beginner">Beginner</span>
+            </div>
+            <h3 class="skill-name">C Programming</h3>
+            <p class="skill-desc">
+              Learning core programming logic, loops, functions, arrays, and structured
+              problem-solving fundamentals.
+            </p>
+            <div class="level-indicator" aria-label="Skill level: Beginner">
+              <span class="dot filled"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="level-caption">Foundational stage</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box">
+                <i data-lucide="coffee"></i>
+              </div>
+              <span class="level-badge level-beginner">Beginner</span>
+            </div>
+            <h3 class="skill-name">Java</h3>
+            <p class="skill-desc">
+              Building familiarity with Java syntax and introductory object-oriented programming
+              concepts through coursework.
+            </p>
+            <div class="level-indicator" aria-label="Skill level: Beginner">
+              <span class="dot filled"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="level-caption">Foundational stage</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box">
+                <i data-lucide="globe"></i>
+              </div>
+              <span class="level-badge level-beginner">Beginner</span>
+            </div>
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-desc">
+              Creating clean, semantic web page structures and learning the building blocks of
+              modern frontend development.
+            </p>
+            <div class="level-indicator" aria-label="Skill level: Beginner">
+              <span class="dot filled"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="level-caption">Foundational stage</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box">
+                <i data-lucide="git-branch"></i>
+              </div>
+              <span class="level-badge level-basic">Basic Knowledge</span>
+            </div>
+            <h3 class="skill-name">Git &amp; GitHub</h3>
+            <p class="skill-desc">
+              Understanding basic version control workflows, repositories, commits, and storing
+              academic code safely online.
+            </p>
+            <div class="level-indicator" aria-label="Skill level: Basic Knowledge">
+              <span class="dot filled"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="level-caption">Basic workflow</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="icon-box">
+                <i data-lucide="network"></i>
+              </div>
+              <span class="level-badge level-learning">Currently Learning</span>
+            </div>
+            <h3 class="skill-name">Data Structures &amp; Algorithms</h3>
+            <p class="skill-desc">
+              Actively studying arrays, linked lists, stacks, queues, searching, and sorting to
+              improve analytical thinking.
+            </p>
+            <div class="level-indicator" aria-label="Skill level: Currently Learning">
+              <span class="dot filled pulse"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="level-caption">In progress</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION
+         ========================================================= -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / Projects</span>
+          <h2 class="section-title">Featured academic project.</h2>
+          <p class="section-subtitle">
+            Hands-on work exploring how machine learning can assist with image-based classification.
+          </p>
+        </div>
+
+        <article class="card project-card reveal">
+          <div class="project-media">
+            <img
+              src="assets/project-blood-cell.svg"
+              alt="Illustration of Blood Cell Subtype Classification Using Machine Learning"
+              width="800"
+              height="500"
+            />
+            <span class="project-type-badge">
+              <i data-lucide="flask-conical"></i>
+              Academic ML Project
+            </span>
+          </div>
+
+          <div class="project-body">
+            <span class="project-index">Project 01</span>
+            <h3 class="project-title">
+              Blood Cell Subtype Classification Using Machine Learning
+            </h3>
+            <p class="project-description">
+              An academic machine learning project developed using Python and Google Colab,
+              focused on classifying blood cell subtypes from images.
+            </p>
+
+            <ul class="project-highlights">
+              <li>
+                <i data-lucide="check-circle-2"></i>
+                <span>Developed a machine learning model to classify blood cell subtypes from images.</span>
+              </li>
+              <li>
+                <i data-lucide="check-circle-2"></i>
+                <span>Implemented and ran the project in Google Colab using Python.</span>
+              </li>
+            </ul>
+
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Google Colab</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Image Classification</span>
+            </div>
+
+            <div class="project-links">
+              <a
+                href="#"
+                class="btn btn-secondary btn-sm is-placeholder"
+                data-placeholder-msg="Add your GitHub repository link in index.html when you upload the project code."
+              >
+                <i data-lucide="github"></i>
+                <span>Source Code (Soon)</span>
+              </a>
+              <a
+                href="#"
+                class="btn btn-ghost btn-sm is-placeholder"
+                data-placeholder-msg="Add your Google Colab notebook link in index.html when ready to share."
+              >
+                <i data-lucide="external-link"></i>
+                <span>Colab Notebook (Soon)</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <div class="upcoming-card reveal">
+          <div class="upcoming-icon">
+            <i data-lucide="rocket"></i>
+          </div>
+          <div>
+            <h3>More projects coming soon</h3>
+            <p>
+              As I continue studying Data Structures, Python, and Machine Learning, I'll document
+              and publish new projects right here.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION
+         ========================================================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Education</span>
+          <h2 class="section-title">Academic background.</h2>
+          <p class="section-subtitle">
+            My current engineering degree and pre-university foundation.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+            <div class="card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">2nd Year &middot; Expected Graduation 2029</span>
+                  <h3 class="timeline-title">
+                    Bachelor of Engineering (B.E.) in Artificial Intelligence &amp; Data Science
+                  </h3>
+                </div>
+                <span class="status-badge status-current">Pursuing</span>
+              </div>
+              <p class="timeline-org">Srinivas Institute of Technology, Mangalore</p>
+              <p class="timeline-meta">
+                <i data-lucide="building-2"></i>
+                <span>Affiliated with Visvesvaraya Technological University (VTU)</span>
+              </p>
+              <p class="timeline-desc">
+                Building core foundations in programming, data structures, machine learning, and
+                artificial intelligence through coursework and academic projects.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i data-lucide="book-open"></i>
+            </div>
+            <div class="card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">Pre-University &middot; Science</span>
+                  <h3 class="timeline-title">Pre-University Course (PUC), Science</h3>
+                </div>
+                <span class="status-badge status-completed">Completed</span>
+              </div>
+              <p class="timeline-org">BVVS College, Bagalkot</p>
+              <p class="timeline-meta">
+                <i data-lucide="award"></i>
+                <span>Percentage: 66%</span>
+              </p>
+              <p class="timeline-desc">
+                Completed pre-university studies in Science, building fundamentals in mathematics,
+                science, and analytical problem solving before joining engineering.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INTERNSHIPS & CERTIFICATIONS SECTION
+         ========================================================= -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / Certifications &amp; Internships</span>
+          <h2 class="section-title">Completed programs &amp; certificates.</h2>
+          <p class="section-subtitle">
+            Virtual internships and training programs completed alongside my academic studies.
+            Click any certificate preview to view it larger.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="card cert-card reveal">
+            <button
+              type="button"
+              class="cert-image-btn"
+              data-cert-src="assets/cert-android.svg"
+              data-cert-title="Google Android Developer Virtual Internship – EduSkills"
+              aria-label="Preview Google Android Developer Virtual Internship certificate"
+            >
+              <img
+                src="assets/cert-android.svg"
+                alt="Certificate placeholder for Google Android Developer Virtual Internship - EduSkills"
+                width="800"
+                height="500"
+              />
+              <span class="cert-zoom-hint">
+                <i data-lucide="maximize-2"></i>
+                <span>View Preview</span>
+              </span>
+            </button>
+
+            <div class="cert-body">
+              <div class="cert-top">
+                <span class="cert-category">Virtual Internship</span>
+                <span class="status-badge status-completed">
+                  <i data-lucide="badge-check"></i>
+                  Completed
+                </span>
+              </div>
+              <h3 class="cert-title">Google Android Developer Virtual Internship</h3>
+              <p class="cert-issuer">EduSkills</p>
+              <p class="cert-desc">
+                Completed a structured virtual internship focused on foundational Android
+                application development concepts and guided learning modules.
+              </p>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <button
+              type="button"
+              class="cert-image-btn"
+              data-cert-src="assets/cert-python.svg"
+              data-cert-title="Advanced Python Programming – One-Week Training Program"
+              aria-label="Preview Advanced Python Programming certificate"
+            >
+              <img
+                src="assets/cert-python.svg"
+                alt="Certificate placeholder for Advanced Python Programming one-week training program"
+                width="800"
+                height="500"
+              />
+              <span class="cert-zoom-hint">
+                <i data-lucide="maximize-2"></i>
+                <span>View Preview</span>
+              </span>
+            </button>
+
+            <div class="cert-body">
+              <div class="cert-top">
+                <span class="cert-category">Training Program</span>
+                <span class="status-badge status-completed">
+                  <i data-lucide="badge-check"></i>
+                  Completed
+                </span>
+              </div>
+              <h3 class="cert-title">Advanced Python Programming</h3>
+              <p class="cert-issuer">One-Week Training Program</p>
+              <p class="cert-desc">
+                Completed an intensive one-week training program aimed at strengthening practical
+                Python programming skills and problem-solving confidence.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 / Contact</span>
+          <h2 class="section-title">Let's connect.</h2>
+          <p class="section-subtitle">
+            I'm always open to connecting with fellow students, mentors, and developers—or
+            discussing learning opportunities and collaborations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="card contact-item">
+              <div class="icon-box">
+                <i data-lucide="mail"></i>
+              </div>
+              <a href="mailto:abhishekmathapati21@gmail.com" class="contact-item-text contact-item-link">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">abhishekmathapati21@gmail.com</span>
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copyEmailBtn"
+                data-copy="abhishekmathapati21@gmail.com"
+                aria-label="Copy email address"
+                title="Copy email"
+              >
+                <i data-lucide="copy"></i>
+              </button>
+            </div>
+
+            <a href="tel:+918105633593" class="card contact-item">
+              <div class="icon-box">
+                <i data-lucide="phone"></i>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 8105633593</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="item-arrow"></i>
+            </a>
+
+            <div class="card contact-item static-item">
+              <div class="icon-box">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div class="contact-item-text">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Mangalore, Karnataka, India</span>
+              </div>
+            </div>
+
+            <div class="social-grid">
+              <a
+                href="https://www.linkedin.com/in/abhishek-mathapati-70909a362"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card social-card"
+                aria-label="Abhishek M. on LinkedIn"
+              >
+                <i data-lucide="linkedin"></i>
+                <div>
+                  <span class="social-name">LinkedIn</span>
+                  <span class="social-handle">abhishek-mathapati</span>
+                </div>
+              </a>
+
+              <a
+                href="https://github.com/abhishekmathapati"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card social-card"
+                aria-label="Abhishek M. on GitHub"
+              >
+                <i data-lucide="github"></i>
+                <div>
+                  <span class="social-name">GitHub</span>
+                  <span class="social-handle">@abhishekmathapati</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="card form-card reveal">
+            <h3 class="form-title">Send a Message</h3>
+            <p class="form-subtitle">
+              Fill out the form below to send a message straight to my email inbox.
+            </p>
+
+            <form
+              id="contactForm"
+              action="https://formsubmit.co/abhishekmathapati21@gmail.com"
+              method="POST"
+              novalidate
+            >
+              <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_subject" value="New message from Portfolio Website" />
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="error-message" id="nameError" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="error-message" id="emailError" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="What is this about?"
+                  required
+                />
+                <span class="error-message" id="subjectError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="error-message" id="messageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                <i data-lucide="send"></i>
+                <span>Send Message</span>
+              </button>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+
+              <p class="form-note">
+                Messages are sent directly to <strong>abhishekmathapati21@gmail.com</strong> via
+                FormSubmit once the site is hosted online (e.g., GitHub Pages).
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-badge">AM</span>
+          <span class="brand-name">Abhishek M<span class="accent-dot">.</span></span>
+        </a>
+        <p class="footer-copy">
+          &copy; <span id="currentYear">2026</span> Abhishek M. All rights reserved.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:abhishekmathapati21@gmail.com" aria-label="Email Abhishek M.">
+          <i data-lucide="mail"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/abhishek-mathapati-70909a362"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+        >
+          <i data-lucide="linkedin"></i>
+        </a>
+        <a
+          href="https://github.com/abhishekmathapati"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <i data-lucide="github"></i>
+        </a>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <i data-lucide="arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Certificate Preview Modal -->
+  <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="certModalTitle">Certificate Preview</h3>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close preview">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <img src="" alt="Certificate preview" id="certModalImg" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+
+</html>

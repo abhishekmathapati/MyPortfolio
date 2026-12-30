@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680" role="img" aria-label="Abhishek M. Profile Photo Placeholder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d172e"/>
+      <stop offset="55%" stop-color="#080d1c"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <radialGradient id="glowTop" cx="50%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#1d4ed8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="silhouetteGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0.10"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#60a5fa" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="680" rx="28" fill="url(#bgGrad)"/>
+  <rect width="600" height="680" rx="28" fill="url(#grid)"/>
+  <rect width="600" height="680" rx="28" fill="url(#glowTop)"/>
+
+  <!-- Decorative orbit rings -->
+  <circle cx="300" cy="285" r="195" fill="none" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="6 8"/>
+  <circle cx="300" cy="285" r="152" fill="none" stroke="url(#ringGrad)" stroke-width="1.8"/>
+
+  <!-- Subtle nodes on orbit -->
+  <circle cx="105" cy="285" r="4" fill="#38bdf8" fill-opacity="0.7"/>
+  <circle cx="495" cy="285" r="4" fill="#60a5fa" fill-opacity="0.7"/>
+  <circle cx="300" cy="90" r="3.5" fill="#60a5fa" fill-opacity="0.5"/>
+
+  <!-- Stylized developer silhouette + monogram circle -->
+  <circle cx="300" cy="285" r="136" fill="#0b1326" stroke="#1e293b" stroke-width="1"/>
+  <clipPath id="portraitClip">
+    <circle cx="300" cy="285" r="135"/>
+  </clipPath>
+  <g clip-path="url(#portraitClip)">
+    <!-- Shoulders -->
+    <ellipse cx="300" cy="400" rx="108" ry="86" fill="url(#silhouetteGrad)"/>
+    <!-- Head -->
+    <circle cx="300" cy="248" r="50" fill="url(#silhouetteGrad)"/>
+    <!-- Monogram overlay -->
+    <text x="300" y="302" text-anchor="middle" fill="#e2e8f0" fill-opacity="0.92" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="68" font-weight="700" letter-spacing="4">AM</text>
+  </g>
+
+  <!-- Subtle corner brackets -->
+  <path d="M 40 72 L 40 40 L 72 40" fill="none" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 560 72 L 560 40 L 528 40" fill="none" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 40 608 L 40 640 L 72 640" fill="none" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 560 608 L 560 640 L 528 640" fill="none" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Bottom label inside placeholder -->
+  <rect x="130" y="510" width="340" height="72" rx="16" fill="#0b1224" fill-opacity="0.88" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="300" y="542" text-anchor="middle" fill="#f1f5f9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="600">Your Profile Photo Here</text>
+  <text x="300" y="566" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13">Replace assets/profile-placeholder.svg</text>
+</svg>

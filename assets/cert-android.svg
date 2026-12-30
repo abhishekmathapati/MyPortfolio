@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Google Android Developer Virtual Internship Certificate Placeholder">
+  <defs>
+    <linearGradient id="cbg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1530"/>
+      <stop offset="100%" stop-color="#060a17"/>
+    </linearGradient>
+    <radialGradient id="cglow1" cx="50%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#060a17" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" rx="16" fill="url(#cbg1)"/>
+  <rect width="800" height="500" rx="16" fill="url(#cglow1)"/>
+  <!-- Outer Certificate Border -->
+  <rect x="26" y="26" width="748" height="448" rx="12" fill="none" stroke="#60a5fa" stroke-opacity="0.32" stroke-width="1.5"/>
+  <rect x="40" y="40" width="720" height="420" rx="8" fill="none" stroke="#3b82f6" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="6 5"/>
+
+  <!-- Emblem -->
+  <circle cx="400" cy="128" r="34" fill="#172554" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.5"/>
+  <path d="M388 128 l8 8 l16 -18" fill="none" stroke="#60a5fa" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Text -->
+  <text x="400" y="196" text-anchor="middle" fill="#60a5fa" font-family="monospace" font-size="13" letter-spacing="3">CERTIFICATE OF COMPLETION</text>
+  <text x="400" y="246" text-anchor="middle" fill="#f1f5f9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" font-weight="700">Google Android Developer</text>
+  <text x="400" y="284" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="500">Virtual Internship · EduSkills</text>
+
+  <line x1="250" y1="316" x2="550" y2="316" stroke="#334155" stroke-width="1"/>
+  <text x="400" y="352" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16">Awarded to <tspan fill="#e2e8f0" font-weight="600">Abhishek M.</tspan></text>
+
+  <!-- Replace note -->
+  <rect x="215" y="388" width="370" height="40" rx="20" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="400" y="413" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12">Replace assets/cert-android.svg with your image</text>
+</svg>
